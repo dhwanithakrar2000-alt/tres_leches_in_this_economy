@@ -3,295 +3,265 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My Little Money Book ✿</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Money Journal ♡</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
-:root{--ink:#403c46;--muted:#89828c;--pink:#f8dce5;--peach:#ffe4d2;--yellow:#fff0b9;--green:#dcebdc;--purple:#e8dff5;--paper:#fffdf9;--line:#eee7e1}
-*{box-sizing:border-box}
-body{margin:0;background:#f8f3ed;color:var(--ink);font-family:'DM Sans',sans-serif}
-button,input,select{font:inherit}
-button{cursor:pointer}
-.wrap{max-width:1180px;margin:auto;padding:28px 22px}
-header{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:26px}
-.logo{font-family:'Playfair Display',serif;font-size:29px}
-.logo small{display:block;font:12px 'DM Sans';color:var(--muted);margin-top:3px}
-.sticker{background:var(--yellow);padding:9px 15px;border-radius:18px;transform:rotate(3deg);font-size:12px;font-weight:700}
-nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-nav button{border:1px solid var(--line);background:#fff;padding:10px 17px;border-radius:30px;color:var(--muted);font-weight:600}
-nav button.active{background:var(--ink);color:white;border-color:var(--ink)}
-h1,h2,h3,p{margin-top:0}
-h1{font:700 30px 'Playfair Display';margin-bottom:7px}
-h2{font:700 21px 'Playfair Display'}
-h3{font-size:15px}
-.sub{color:var(--muted);font-size:13px;margin-bottom:23px}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:17px}
-.card{background:white;border:1px solid var(--line);border-radius:19px;padding:19px;box-shadow:0 4px 15px #5b423308}
-.card.pink{background:#fff0f3}.card.yellow{background:#fff8df}.card.green{background:#edf5eb}.card.purple{background:#f2edfa}.card.peach{background:#fff0e6}
-.metric-label{font-size:12px;color:var(--muted);font-weight:600}
-.metric{font-size:24px;font-weight:800;margin:9px 0 3px}
-.note{font-size:11px;color:var(--muted)}
-.panel{background:white;border:1px solid var(--line);border-radius:19px;padding:22px;margin-bottom:17px}
-.panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:15px}
-.panel-head h2{margin:0}
-.btn{border:0;border-radius:12px;padding:11px 16px;background:var(--ink);color:white;font-weight:700}
-.btn.light{background:#f5f0eb;color:var(--ink)}
-.btn.small{padding:8px 12px;font-size:12px}
-.row{display:flex;justify-content:space-between;gap:10px;align-items:center}
-.bar{height:9px;background:#f1ece8;border-radius:20px;overflow:hidden;margin:10px 0}
-.bar span{display:block;height:100%;border-radius:20px;background:#b8a2d6}
-.bar.green span{background:#91b99b}
-.bar.pink span{background:#e5a6b9}
-.bar.yellow span{background:#e5c56b}
-table{width:100%;border-collapse:collapse;font-size:13px}
-th,td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line)}
-th{font-size:11px;color:var(--muted);font-weight:700}
-td:last-child,th:last-child{text-align:right}
-input,select{width:100%;padding:12px;border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--ink)}
-label{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-bottom:7px}
-.formgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:15px}
-.formgrid .full{grid-column:1/-1}
-.section{display:none}.section.active{display:block}
-.pill{font-size:11px;background:#f5f0eb;padding:5px 9px;border-radius:20px}
-.empty{text-align:center;padding:28px;color:var(--muted);font-size:13px}
-.category{display:flex;align-items:center;gap:9px}
-.dot{width:10px;height:10px;border-radius:50%;background:#e5b3c4}
-footer{text-align:center;color:var(--muted);font-size:11px;padding:25px}
-@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.wrap{padding:20px 13px}.logo{font-size:24px}.formgrid{grid-template-columns:1fr}.formgrid .full{grid-column:auto}table{font-size:11px}th,td{padding:9px 4px}}
+:root{--ink:#383247;--muted:#898397;--pink:#f5dce5;--lav:#e9e2f7;--yellow:#f9edc9;--green:#dceee2;--blue:#dceaf5;--paper:#fffefa;--line:#eee9e4;--purple:#927dbb}
+*{box-sizing:border-box}body{margin:0;background:#f7f3ef;color:var(--ink);font-family:'DM Sans',sans-serif}button,input,select{font:inherit}button{cursor:pointer}
+.app{max-width:1100px;margin:auto;padding:25px 20px 55px}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;gap:12px}
+.logo{font:700 27px 'Playfair Display',serif}.logo span{color:#c17e9c}
+.month{padding:10px;border:1px solid var(--line);border-radius:12px;background:white;color:var(--ink)}
+.hero{background:var(--lav);padding:26px 28px;border-radius:23px;margin-bottom:20px;position:relative}
+.hero h1{font:700 30px 'Playfair Display',serif;margin:0 0 7px}.hero p{margin:0;color:#716981;font-size:14px}.flower{position:absolute;right:27px;top:12px;font-size:48px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}
+.tab{border:0;background:white;padding:11px 17px;border-radius:13px;color:#716b7e;font-weight:700}
+.tab.active{background:var(--ink);color:white}
+.page{display:none}.page.active{display:block}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:15px}
+.card{background:white;border:1px solid var(--line);border-radius:19px;padding:19px}
+.pink{background:var(--pink)}.lav{background:var(--lav)}.green{background:var(--green)}.blue{background:var(--blue)}.yellow{background:var(--yellow)}
+.label{font-size:11px;color:var(--muted);font-weight:800;text-transform:uppercase;letter-spacing:.07em}
+.value{font-size:25px;font-weight:800;margin:8px 0 3px}.sub{font-size:12px;color:var(--muted)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+h2{font:700 21px 'Playfair Display',serif;margin:0 0 17px}
+.line{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:13px 0;font-size:14px}
+.line strong{font-weight:700}
+.progress{height:9px;border-radius:20px;background:#f0edf0;overflow:hidden;margin:9px 0 14px}
+.progress span{height:100%;display:block;background:#a58fc8;border-radius:20px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.field{display:flex;flex-direction:column;gap:6px}.full{grid-column:1/-1}
+label{font-size:12px;font-weight:700;color:#777184}
+input,select{padding:12px;border:1px solid var(--line);border-radius:11px;background:#fffdfa;color:var(--ink);width:100%;min-width:0}
+.btn{border:0;border-radius:12px;padding:12px 17px;background:var(--ink);color:white;font-weight:700}
+.soft{background:var(--lav);color:var(--ink)}.rose{background:var(--pink);color:var(--ink)}
+.piearea{display:flex;align-items:center;gap:25px;flex-wrap:wrap}
+.pie{width:185px;height:185px;border-radius:50%;background:#eee;flex:none;position:relative}
+.pie:after{content:"";position:absolute;inset:43px;background:white;border-radius:50%}
+.piecenter{position:absolute;z-index:1;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:17px}
+.legend{display:grid;gap:11px;flex:1;min-width:150px}
+.legend div{display:flex;justify-content:space-between;gap:12px;font-size:13px;align-items:center}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:7px}
+.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}td,th{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--muted);font-size:11px;text-transform:uppercase}
+.empty{text-align:center;color:var(--muted);padding:22px}
+.note{background:var(--yellow);padding:14px;border-radius:14px;font-size:13px;line-height:1.6;margin-top:15px}
+.footer{text-align:center;color:var(--muted);font-size:12px;margin-top:35px}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+@media(max-width:700px){.app{padding:16px 12px}.grid{grid-template-columns:1fr 1fr}.cols{grid-template-columns:1fr}.hero h1{font-size:25px}.flower{font-size:37px}.card{padding:15px}.value{font-size:21px}}
+@media(max-width:380px){.tab{padding:10px 12px;font-size:12px}}
 </style>
 </head>
 <body>
-<div class="wrap">
+<div class="app">
 <header>
- <div class="logo">My Little Money Book ✿<small>A little more mindful, a little more money-wise.</small></div>
- <div class="sticker">💸 main character energy</div>
+<div class="logo">little <span>money</span> journal ✿</div>
+<input class="month" type="month" id="month">
 </header>
-<nav id="nav">
- <button class="active" data-tab="overview">🏡 Overview</button>
- <button data-tab="expense">＋ Expense</button>
- <button data-tab="budget">📒 Budget</button>
- <button data-tab="savings">🐷 Savings</button>
- <button data-tab="history">🧾 History</button>
- <button data-tab="settings">⚙ Settings</button>
+
+<section class="hero">
+<div class="flower">✿</div>
+<h1>A little more money clarity.</h1>
+<p>Track what comes in, what goes out, and what you're saving for.</p>
+</section>
+
+<nav>
+<button class="tab active" data-page="overview">♡ Overview</button>
+<button class="tab" data-page="expenses">＋ Expenses</button>
+<button class="tab" data-page="budget">☁ Budget</button>
+<button class="tab" data-page="savings">☆ Savings</button>
 </nav>
 
-<section id="overview" class="section active">
- <h1>Your money, at a glance.</h1>
- <p class="sub">A little check-in with your finances. No judgement, just progress. ♡</p>
- <div class="grid">
-  <div class="card pink"><div class="metric-label">MONTHLY TAKE-HOME</div><div class="metric" id="incomeMetric">₹78,542</div><div class="note">Your monthly salary</div></div>
-  <div class="card yellow"><div class="metric-label">PLANNED EXPENSES</div><div class="metric" id="budgetMetric">₹41,008</div><div class="note">Your regular monthly costs</div></div>
-  <div class="card green"><div class="metric-label">SAVINGS ALLOCATIONS</div><div class="metric">₹25,000</div><div class="note">SIP + emergency + travel plan</div></div>
-  <div class="card purple"><div class="metric-label">AVAILABLE AFTER PLAN</div><div class="metric" id="leftMetric">₹12,534</div><div class="note">For flexible spending and buffer</div></div>
- </div>
- <div class="grid" style="grid-template-columns:repeat(2,1fr)">
-  <div class="card peach"><div class="metric-label">EMERGENCY SAVINGS</div><div class="metric" id="emergencyMetric">₹9,000</div><div class="note">Starting balance · planned December addition ₹5,000</div></div>
-  <div class="card pink"><div class="metric-label">TRAVEL FUND</div><div class="metric" id="travelMetric">₹0</div><div class="note">Target ₹20,000 · ₹10,000 December + ₹10,000 January</div></div>
- </div>
- <div class="panel">
-  <div class="panel-head"><h2>This month's spending</h2><span class="pill" id="monthLabel"></span></div>
-  <div class="row"><span class="metric-label">Actual expenses recorded</span><strong id="actualTotal">₹0</strong></div>
-  <div class="bar pink"><span id="spendBar" style="width:0%"></span></div>
-  <div class="row"><span class="note">Regular expense budget: ₹41,008</span><span class="note" id="budgetPercent">0% used</span></div>
- </div>
- <div class="panel">
-  <div class="panel-head"><h2>Recent money moves</h2><button class="btn light small" onclick="showTab('history')">See all</button></div>
-  <div id="recentList" class="empty">No expenses recorded yet. Your money diary starts here! ✨</div>
- </div>
-</section>
-
-<section id="expense" class="section">
- <h1>Log a little money move.</h1><p class="sub">Keep it simple. Add expenses when you want to.</p>
- <div class="panel">
-  <h2>＋ New expense</h2>
-  <form id="expenseForm">
-   <div class="formgrid">
-    <div><label>Amount (₹)</label><input id="amount" type="number" min="1" required placeholder="e.g. 450"></div>
-    <div><label>Date</label><input id="date" type="date" required></div>
-    <div><label>Category</label><select id="category"></select></div>
-    <div><label>Subcategory</label><select id="subcategory"></select></div>
-    <div><label>Payment method</label><select id="payment"><option>GPay</option><option>Debit Card</option><option>Cash</option></select></div>
-    <div><label>What was it for?</label><input id="description" placeholder="e.g. Dinner with friends"></div>
-   </div>
-   <button class="btn" type="submit">Save expense ✿</button>
-  </form>
- </div>
-</section>
-
-<section id="budget" class="section">
- <h1>Your monthly budget.</h1><p class="sub">Your regular commitments, based on the numbers you shared.</p>
- <div class="panel">
-  <div class="panel-head"><h2>Monthly income</h2><strong>₹78,542</strong></div>
-  <div id="budgetList"></div>
- </div>
- <div class="panel">
-  <h2>Planned monthly allocations</h2>
-  <table><tbody>
-   <tr><td>SIP investment</td><td>₹10,000</td></tr>
-   <tr><td>Travel fund (December plan)</td><td>₹10,000</td></tr>
-   <tr><td>Emergency savings (December plan)</td><td>₹5,000</td></tr>
-   <tr><td><strong>Total planned</strong></td><td><strong>₹25,000</strong></td></tr>
-  </tbody></table>
-  <p class="note" style="margin-top:12px">These are planned allocations, not recorded transactions. Record contributions in Savings when you actually transfer the money.</p>
- </div>
- <div class="panel"><h2>What's left after the plan?</h2><div class="metric">₹12,534</div><p class="note">Your flexible buffer after regular costs, SIP, travel and emergency savings allocations.</p></div>
-</section>
-
-<section id="savings" class="section">
- <h1>Little by little, it adds up.</h1><p class="sub">Track what you've actually put aside. Planned money isn't counted until you add it.</p>
- <div class="grid" style="grid-template-columns:repeat(2,1fr)">
-  <div class="card green"><div class="metric-label">EMERGENCY FUND</div><div class="metric" id="emergencyBig">₹9,000</div><div class="note">Starting balance</div><div class="bar green"><span id="emergencyBar" style="width:18%"></span></div><div class="note">Goal: ₹50,000</div></div>
-  <div class="card pink"><div class="metric-label">TRAVEL FUND</div><div class="metric" id="travelBig">₹0</div><div class="note">For your January trip</div><div class="bar pink"><span id="travelBar" style="width:0%"></span></div><div class="note">Goal: ₹20,000</div></div>
- </div>
- <div class="panel">
-  <h2>Record a savings contribution</h2>
-  <form id="savingForm">
-   <div class="formgrid">
-    <div><label>Fund</label><select id="fund"><option value="emergency">Emergency savings</option><option value="travel">Travel fund</option></select></div>
-    <div><label>Amount (₹)</label><input id="savingAmount" type="number" min="1" required placeholder="e.g. 5000"></div>
-    <div><label>Date</label><input id="savingDate" type="date" required></div>
-    <div><label>Note</label><input id="savingNote" placeholder="e.g. December contribution"></div>
-   </div>
-   <button class="btn">Add contribution ✨</button>
-  </form>
- </div>
- <div class="panel">
-  <h2>Investment reminder</h2>
-  <div class="row"><span>SIP allocation</span><strong>₹10,000 / month</strong></div>
-  <p class="note" style="margin-top:9px">Your SIP is part of your monthly plan. This tracker doesn't connect to your investment account or verify transactions.</p>
- </div>
-</section>
-
-<section id="history" class="section">
- <h1>Your money diary.</h1><p class="sub">All the expenses and savings contributions you've recorded.</p>
- <div class="panel">
-  <div class="panel-head"><h2>Transactions</h2><select id="historyFilter" style="max-width:160px" onchange="renderHistory()"><option value="all">Everything</option><option value="expense">Expenses</option><option value="saving">Savings</option></select></div>
-  <div id="historyList"></div>
- </div>
-</section>
-
-<section id="settings" class="section">
- <h1>Your little settings corner.</h1><p class="sub">Your information stays in this browser unless you export it.</p>
- <div class="panel">
-  <h2>Backup your data</h2><p class="note">Download a JSON backup to keep your entries safe or move them to another browser.</p>
-  <button class="btn" onclick="backup()">Download backup ↓</button>
-  <div style="height:14px"></div>
-  <label>Restore from backup</label><input type="file" id="restoreFile" accept=".json,application/json">
-  <div style="height:14px"></div>
-  <button class="btn light" onclick="exportCSV()">Export expenses as CSV</button>
- </div>
- <div class="panel">
-  <h2>Your starting numbers</h2>
-  <table><tbody>
-   <tr><td>Monthly take-home salary</td><td>₹78,542</td></tr>
-   <tr><td>Rent</td><td>₹23,500</td></tr>
-   <tr><td>Utilities</td><td>₹2,360</td></tr>
-   <tr><td>Groceries & household</td><td>₹4,000</td></tr>
-   <tr><td>Commute & cabs</td><td>₹8,000</td></tr>
-   <tr><td>Subscriptions & gym</td><td>₹3,148</td></tr>
-   <tr><td>Emergency savings starting balance</td><td>₹9,000</td></tr>
-  </tbody></table>
-  <p class="note" style="margin-top:12px">Maid expense of ₹2,500 is excluded because it's paid from separate funding. Food delivery and outings aren't actively tracked beyond the broad Food & Drinks category.</p>
- </div>
- <div class="panel">
-  <h2>Privacy note ♡</h2>
-  <p class="note">Your entries are stored in local browser storage on this device. Publishing this website makes the page accessible through its link, but it does not sync your financial data between devices. Anyone using this browser profile may be able to access the stored data. Export backups regularly.</p>
-  <button class="btn light" onclick="if(confirm('This will erase all your recorded expenses and savings contributions on this browser. Continue?')){localStorage.removeItem(KEY);location.reload()}">Reset recorded data</button>
- </div>
-</section>
-<footer>Made with a little love and a lot of spreadsheets. ♡</footer>
+<section class="page active" id="overview">
+<div class="grid">
+<div class="card pink"><div class="label">Monthly income</div><div class="value" id="income">₹78,542</div><div class="sub">Take-home salary</div></div>
+<div class="card"><div class="label">Total spent</div><div class="value" id="spent">₹0</div><div class="sub">Actual expenses this month</div></div>
+<div class="card blue"><div class="label">Money remaining</div><div class="value" id="remaining">₹78,542</div><div class="sub">Income minus expenses</div></div>
+<div class="card green"><div class="label">Saved / invested</div><div class="value" id="saved">₹0</div><div class="sub">Contributions this month</div></div>
 </div>
+
+<div class="cols">
+<div class="card">
+<h2>Needs vs wants ♡</h2>
+<div class="piearea">
+<div class="pie" id="needsPie"><div class="piecenter"><span id="pieTotal">₹0</span><small class="sub">spent</small></div></div>
+<div class="legend">
+<div><span><i class="dot" style="background:#91b99e"></i>Needs</span><strong id="needsTotal">₹0</strong></div>
+<div><span><i class="dot" style="background:#d6a0b7"></i>Wants</span><strong id="wantsTotal">₹0</strong></div>
+<div><span><i class="dot" style="background:#b5a4d8"></i>Savings</span><strong id="savingsTotal">₹0</strong></div>
+</div>
+</div>
+<div class="note">Needs are your essentials. Wants are your lifestyle spending. Savings are tracked separately, not counted as expenses.</div>
+</div>
+
+<div class="card">
+<h2>Where it went ✨</h2>
+<div id="categoryChart"></div>
+</div>
+</div>
+
+<div class="card" style="margin-top:15px">
+<h2>Latest expenses</h2>
+<div id="recent"></div>
+</div>
+</section>
+
+<section class="page" id="expenses">
+<div class="card">
+<h2>Add an expense ✎</h2>
+<form id="expenseForm">
+<div class="field"><label>What did you spend on?</label><input id="desc" placeholder="e.g. Dinner with friends" required></div>
+<div class="field"><label>Amount (₹)</label><input id="amount" type="number" min="1" required placeholder="0"></div>
+<div class="field"><label>Category</label><select id="category"></select></div>
+<div class="field"><label>Subcategory</label><select id="subcategory"></select></div>
+<div class="field"><label>Date</label><input id="date" type="date" required></div>
+<div class="field"><label>Payment method</label><select id="payment"><option>GPay</option><option>Debit Card</option><option>Cash</option></select></div>
+<div class="field full"><label>Note (optional)</label><input id="note" placeholder="Add a little note"></div>
+<div class="field full"><button class="btn">Save expense ♡</button></div>
+</form>
+</div>
+<div class="card" style="margin-top:15px">
+<h2>Expenses this month</h2>
+<div id="expenseList"></div>
+</div>
+</section>
+
+<section class="page" id="budget">
+<div class="card">
+<h2>Your monthly budget ☁</h2>
+<div class="line"><span>Monthly income</span><input id="incomeInput" type="number" style="max-width:150px" value="78542"></div>
+<p class="sub">Set a monthly limit for each category. Your total category budgets can be less than your salary.</p>
+<div id="budgetRows"></div>
+<button class="btn" id="saveBudget">Save budget</button>
+<div class="note" id="budgetSummary"></div>
+</div>
+</section>
+
+<section class="page" id="savings">
+<div class="grid">
+<div class="card green"><div class="label">Emergency fund balance</div><div class="value" id="emergencyBalance">₹9,000</div></div>
+<div class="card pink"><div class="label">Travel fund balance</div><div class="value" id="travelBalance">₹0</div></div>
+<div class="card lav"><div class="label">SIP contributions</div><div class="value" id="sipBalance">₹0</div></div>
+<div class="card blue"><div class="label">Total saved / invested</div><div class="value" id="totalSavings">₹9,000</div></div>
+</div>
+<div class="cols">
+<div class="card">
+<h2>Record a contribution ☆</h2>
+<form id="savingForm">
+<div class="field full"><label>Saving towards</label><select id="savingType"><option value="Emergency">Emergency fund</option><option value="Travel">Travel fund</option><option value="SIP">SIP investment</option></select></div>
+<div class="field"><label>Amount (₹)</label><input id="savingAmount" type="number" min="1" required></div>
+<div class="field"><label>Date</label><input id="savingDate" type="date" required></div>
+<div class="field full"><label>Note</label><input id="savingNote" placeholder="Optional"></div>
+<div class="field full"><button class="btn">Save contribution ♡</button></div>
+</form>
+</div>
+<div class="card">
+<h2>Your savings goals</h2>
+<div class="line"><span>Emergency fund starting balance</span><strong id="emergencyStart">₹9,000</strong></div>
+<div class="line"><span>Travel goal</span><input id="travelTarget" type="number" value="20000" style="max-width:125px"></div>
+<div class="line"><span>Travel saved</span><strong id="travelSaved">₹0</strong></div>
+<div class="progress"><span id="travelProgress"></span></div>
+<div class="line"><span>SIP monthly plan</span><input id="sipTarget" type="number" value="10000" style="max-width:125px"></div>
+<button class="btn soft" id="saveGoals">Save goals</button>
+</div>
+</div>
+<div class="card" style="margin-top:15px">
+<h2>Contribution history</h2><div id="savingList"></div>
+</div>
+</section>
+
+<div class="footer">Your little money journal · Made with love ✿<br>Remember to back up your data regularly.</div>
+</div>
+
 <script>
-const KEY='littleMoneyBook_v1';
-const income=78542;
-const budgets=[
- ['Rent',23500,[]],
- ['Utilities',2360,['Electricity','Wi-Fi','Phone']],
- ['Groceries & Household',4000,[]],
- ['Commute & Cabs',8000,['Cabs','Public transport']],
- ['Subscriptions & Gym',3148,['Netflix','Google Play storage','Apple storage','Spotify','Gym']],
- ['Food & Drinks',0,['Online orders (Zomato / Swiggy)','Bar outings','Cafes','Restaurants']],
- ['Shopping',0,[]],
- ['Travel',0,[]],
- ['Misc',0,[]]
-];
-const fmt=n=>'₹'+Number(n||0).toLocaleString('en-IN',{maximumFractionDigits:0});
-const today=new Date().toISOString().slice(0,10);
+const KEY='littleMoneyJournal_v1';
+const defaults={
+salary:78542,emergencyStart:9000,travelGoal:20000,sipPlan:10000,
+budgets:{'Rent':23500,'Utilities':2360,'Groceries & Household':4000,'Commute / Cabs':8000,'Subscriptions':3148,'Food & Drinks':0,'Shopping':0,'Travel':0,'Misc':0},
+expenses:[],contributions:[]
+};
 let data;
-try{data=JSON.parse(localStorage.getItem(KEY))||{expenses:[],savings:[],emergency:9000,travel:0}}catch(e){data={expenses:[],savings:[],emergency:9000,travel:0}}
-function save(){localStorage.setItem(KEY,JSON.stringify(data));render()}
-function showTab(id){document.querySelectorAll('.section').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x.dataset.tab===id));if(id==='history')renderHistory()}
-document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
-function categorySetup(){
- const c=document.getElementById('category');
- c.innerHTML=budgets.map(b=>`<option>${b[0]}</option>`).join('');
- c.addEventListener('change',subSetup);subSetup();
-}
-function subSetup(){const b=budgets.find(x=>x[0]===document.getElementById('category').value);const s=document.getElementById('subcategory');s.innerHTML='<option value="">General</option>'+(b?b[2].map(x=>`<option>${x}</option>`).join(''):'')}
-document.getElementById('date').value=today;
-document.getElementById('savingDate').value=today;
-categorySetup();
-document.getElementById('expenseForm').addEventListener('submit',e=>{
- e.preventDefault();
- data.expenses.unshift({id:Date.now(),amount:Number(amount.value),date:date.value,category:category.value,subcategory:subcategory.value,payment:payment.value,description:description.value});
- e.target.reset();date.value=today;save();showTab('overview');
-});
-document.getElementById('savingForm').addEventListener('submit',e=>{
- e.preventDefault();const fund=document.getElementById('fund').value;const amount=Number(document.getElementById('savingAmount').value);
- data.savings.unshift({id:Date.now(),fund,amount,date:savingDate.value,note:savingNote.value});
- data[fund]+=amount;e.target.reset();savingDate.value=today;save();
-});
+try{
+const old=JSON.parse(localStorage.getItem(KEY)||'{}');
+data={...defaults,...old,budgets:{...defaults.budgets,...(old.budgets||{})},expenses:old.expenses||[],contributions:old.contributions||[]};
+}catch(e){data=JSON.parse(JSON.stringify(defaults))}
+const categories={
+'Rent':['Rent'],
+'Utilities':['Electricity','Wi-Fi','Phone'],
+'Groceries & Household':['Groceries','Household'],
+'Commute / Cabs':['Cabs','Public transport'],
+'Subscriptions':['Subscriptions','Gym'],
+'Food & Drinks':['Online orders (Zomato / Swiggy)','Bar outings','Cafes','Restaurants'],
+'Shopping':['Shopping'],
+'Travel':['Travel'],
+'Misc':['Miscellaneous']
+};
+const needs=['Rent','Utilities','Groceries & Household','Commute / Cabs'];
+const wants=['Subscriptions','Food & Drinks','Shopping','Travel','Misc'];
+const colors=['#91b99e','#d6a0b7','#b5a4d8','#e7c77f','#8fb8cc','#d8a18b','#a7a2c9','#b4c78c','#d49bb1'];
+const $=id=>document.getElementById(id);
+const money=n=>'₹'+Math.round(Number(n)||0).toLocaleString('en-IN');
+const today=()=>new Date().toISOString().slice(0,10);
+const month=()=> $('month').value||today().slice(0,7);
+const sum=a=>a.reduce((t,x)=>t+Number(x.amount||0),0);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function persist(){localStorage.setItem(KEY,JSON.stringify(data));render()}
+function monthlyExpenses(){return data.expenses.filter(x=>x.date?.startsWith(month()))}
+function monthlySavings(){return data.contributions.filter(x=>x.date?.startsWith(month()))}
+function total(type){return sum(data.contributions.filter(x=>x.type===type))}
+function emergency(){return data.emergencyStart+total('Emergency')}
+function selectOptions(el,arr){el.innerHTML=arr.map(x=>`<option>${esc(x)}</option>`).join('')}
+function subOptions(){selectOptions($('subcategory'),categories[$('category').value]||[])}
 function render(){
- const regular=budgets.reduce((s,b)=>s+b[1],0);
- const planned=25000;
- document.getElementById('incomeMetric').textContent=fmt(income);
- document.getElementById('budgetMetric').textContent=fmt(regular);
- document.getElementById('leftMetric').textContent=fmt(income-regular-planned);
- document.getElementById('emergencyMetric').textContent=fmt(data.emergency);
- document.getElementById('travelMetric').textContent=fmt(data.travel);
- document.getElementById('emergencyBig').textContent=fmt(data.emergency);
- document.getElementById('travelBig').textContent=fmt(data.travel);
- document.getElementById('emergencyBar').style.width=Math.min(100,data.emergency/50000*100)+'%';
- document.getElementById('travelBar').style.width=Math.min(100,data.travel/20000*100)+'%';
- const month=today.slice(0,7);
- const spent=data.expenses.filter(x=>x.date.slice(0,7)===month).reduce((s,x)=>s+x.amount,0);
- document.getElementById('actualTotal').textContent=fmt(spent);
- document.getElementById('spendBar').style.width=Math.min(100,spent/regular*100)+'%';
- document.getElementById('budgetPercent').textContent=Math.round(spent/regular*100)+'% of regular budget';
- document.getElementById('monthLabel').textContent=new Date().toLocaleDateString('en-IN',{month:'long',year:'numeric'});
- const recent=data.expenses.slice(0,4);
- document.getElementById('recentList').innerHTML=recent.length?recent.map(x=>`<div class="row" style="padding:10px 0;border-bottom:1px solid var(--line)"><div><strong>${esc(x.description||x.category)}</strong><div class="note">${esc(x.category)} · ${x.date}</div></div><strong>${fmt(x.amount)}</strong></div>`).join(''):'<div class="empty">No expenses recorded yet. Your money diary starts here! ✨</div>';
- document.getElementById('budgetList').innerHTML=budgets.filter(b=>b[1]>0).map(b=>{
- const spent=data.expenses.filter(x=>x.category===b[0]&&x.date.slice(0,7)===month).reduce((s,x)=>s+x.amount,0);
- return `<div style="margin:18px 0"><div class="row"><div><strong>${esc(b[0])}</strong><div class="note">${fmt(spent)} spent of ${fmt(b[1])}</div></div><strong>${fmt(b[1])}</strong></div><div class="bar"><span style="width:${Math.min(100,spent/b[1]*100)}%"></span></div></div>`;
- }).join('');
- renderHistory();
+const ex=monthlyExpenses(),sv=monthlySavings(),spent=sum(ex),saved=sum(sv),need=sum(ex.filter(x=>needs.includes(x.category))),want=sum(ex.filter(x=>wants.includes(x.category)));
+$('income').textContent=money(data.salary);$('spent').textContent=money(spent);
+$('remaining').textContent=money(data.salary-spent);$('saved').textContent=money(saved);
+$('pieTotal').textContent=money(spent);$('needsTotal').textContent=money(need);$('wantsTotal').textContent=money(want);$('savingsTotal').textContent=money(saved);
+const n=spent?need/spent*100:0,w=spent?want/spent*100:0;
+$('needsPie').style.background=`conic-gradient(#91b99e 0% ${n}%,#d6a0b7 ${n}% ${n+w}%,#eee ${n+w}% 100%)`;
+const cats=Object.keys(categories).map(c=>({name:c,value:sum(ex.filter(x=>x.category===c))})).filter(x=>x.value>0).sort((a,b)=>b.value-a.value);
+$('categoryChart').innerHTML=cats.length?cats.map((x,i)=>`<div style="margin:11px 0"><div class="line"><span><i class="dot" style="background:${colors[i%colors.length]}"></i>${esc(x.name)}</span><strong>${money(x.value)}</strong></div><div class="progress"><span style="width:${spent?x.value/spent*100:0}%;background:${colors[i%colors.length]}"></span></div></div>`).join(''):'<div class="empty">Your category breakdown will appear here.</div>';
+const recent=ex.slice().sort((a,b)=>b.date.localeCompare(a.date)).slice(0,5);
+$('recent').innerHTML=recent.length?recent.map(x=>`<div class="line"><span>${esc(x.description)} <span class="sub">· ${esc(x.category)}</span></span><strong>${money(x.amount)}</strong></div>`).join(''):'<div class="empty">No expenses yet. Add your first one ♡</div>';
+$('expenseList').innerHTML=ex.length?`<div class="tablewrap"><table><tr><th>Date</th><th>Expense</th><th>Category</th><th>Amount</th><th></th></tr>${ex.slice().sort((a,b)=>b.date.localeCompare(a.date)).map(x=>`<tr><td>${esc(x.date)}</td><td>${esc(x.description)}</td><td>${esc(x.category)} · ${esc(x.subcategory||'')}</td><td>${money(x.amount)}</td><td><button class="btn rose" onclick="removeExpense('${x.id}')">Delete</button></td></tr>`).join('')}</table></div>`:'<div class="empty">Nothing logged this month.</div>';
+$('incomeInput').value=data.salary;
+const budgetTotal=sum(Object.values(data.budgets).map(amount=>({amount})));
+$('budgetRows').innerHTML=Object.entries(data.budgets).map(([c,b])=>{
+const actual=sum(ex.filter(x=>x.category===c)),over=actual>b&&b>0;
+return `<div style="margin:17px 0"><div class="line"><strong>${esc(c)}</strong><span>${money(actual)} spent</span></div><div class="line"><span class="sub">Monthly limit</span><input type="number" min="0" data-budget="${esc(c)}" value="${Number(b)}" style="max-width:140px"></div><div class="progress"><span style="width:${b?Math.min(100,actual/b*100):actual?100:0}%;background:${over?'#c77987':'#a58fc8'}"></span></div><div class="sub">${b?money(Math.max(0,b-actual))+' remaining'+(over?' · Over budget by '+money(actual-b):''):actual?'No limit set':'No spending yet'}</div></div>`;
+}).join('');
+$('budgetSummary').textContent=`Your category budgets total ${money(budgetTotal)}. Your monthly income is ${money(data.salary)}. Unassigned budget: ${money(data.salary-budgetTotal)}.`;
+$('emergencyBalance').textContent=money(emergency());$('travelBalance').textContent=money(total('Travel'));$('sipBalance').textContent=money(total('SIP'));
+$('totalSavings').textContent=money(emergency()+total('Travel')+total('SIP'));
+$('emergencyStart').textContent=money(data.emergencyStart);$('travelTarget').value=data.travelGoal;$('sipTarget').value=data.sipPlan;$('travelSaved').textContent=money(total('Travel'));
+$('travelProgress').style.width=(data.travelGoal?Math.min(100,total('Travel')/data.travelGoal*100):0)+'%';
+$('savingList').innerHTML=data.contributions.slice().sort((a,b)=>b.date.localeCompare(a.date)).map(x=>`<div class="line"><span>${esc(x.type)} · ${esc(x.date)} <span class="sub">${esc(x.note||'')}</span></span><strong>${money(x.amount)}</strong></div>`).join('')||'<div class="empty">No contributions recorded yet.</div>';
 }
-function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function renderHistory(){
- const filter=document.getElementById('historyFilter').value;
- const all=[...data.expenses.map(x=>({...x,type:'expense'})),...data.savings.map(x=>({...x,type:'saving'}))].filter(x=>filter==='all'||x.type===filter).sort((a,b)=>b.date.localeCompare(a.date)||b.id-a.id);
- document.getElementById('historyList').innerHTML=all.length?`<table><thead><tr><th>Date</th><th>Details</th><th>Amount</th><th></th></tr></thead><tbody>${all.map(x=>`<tr><td>${x.date}</td><td>${esc(x.type==='expense'?(x.description||x.category):x.fund+' contribution')}<div class="note">${esc(x.category||x.note||'Savings')}</div></td><td>${fmt(x.amount)}</td><td><button class="btn light small" onclick="removeEntry('${x.type}',${x.id})">Delete</button></td></tr>`).join('')}</tbody></table>`:'<div class="empty">Nothing here yet. Add your first entry! ♡</div>';
-}
-function removeEntry(type,id){
- if(!confirm('Delete this entry?'))return;
- if(type==='expense')data.expenses=data.expenses.filter(x=>x.id!==id);
- else{const x=data.savings.find(x=>x.id===id);if(x)data[x.fund]-=x.amount;data.savings=data.savings.filter(x=>x.id!==id)}
- save();
-}
-function backup(){
- const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});download(blob,'money-book-backup.json');
-}
-function exportCSV(){
- const rows=[['Date','Amount','Category','Subcategory','Payment','Description'],...data.expenses.map(x=>[x.date,x.amount,x.category,x.subcategory,x.payment,x.description])];
- const csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\n');
- download(new Blob([csv],{type:'text/csv'}),'money-book-expenses.csv');
-}
-function download(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();URL.revokeObjectURL(a.href)}
-document.getElementById('restoreFile').addEventListener('change',async e=>{
- const file=e.target.files[0];if(!file)return;
- try{const x=JSON.parse(await file.text());if(!Array.isArray(x.expenses)||!Array.isArray(x.savings)||typeof x.emergency!=='number'||typeof x.travel!=='number')throw Error();data=x;save();alert('Backup restored!')}catch(err){alert('That file does not look like a valid Money Book backup.')}
+function removeExpense(id){if(confirm('Delete this expense?')){data.expenses=data.expenses.filter(x=>x.id!==id);persist()}}
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{
+document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));
+document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===b.dataset.page));
 });
+$('month').value=today().slice(0,7);$('date').value=today();$('savingDate').value=today();
+selectOptions($('category'),Object.keys(categories));subOptions();$('category').onchange=subOptions;
+$('month').onchange=render;
+$('expenseForm').onsubmit=e=>{
+e.preventDefault();
+data.expenses.push({id:crypto.randomUUID(),description:$('desc').value.trim(),amount:Number($('amount').value),category:$('category').value,subcategory:$('subcategory').value,date:$('date').value,payment:$('payment').value,note:$('note').value});
+e.target.reset();$('date').value=today();subOptions();persist();
+};
+$('savingForm').onsubmit=e=>{
+e.preventDefault();data.contributions.push({id:crypto.randomUUID(),type:$('savingType').value,amount:Number($('savingAmount').value),date:$('savingDate').value,note:$('savingNote').value});
+e.target.reset();$('savingDate').value=today();persist();
+};
+$('saveBudget').onclick=()=>{
+document.querySelectorAll('[data-budget]').forEach(el=>data.budgets[el.dataset.budget]=Math.max(0,Number(el.value)||0));
+data.salary=Math.max(0,Number($('incomeInput').value)||0);persist();alert('Budget saved ♡');
+};
+$('saveGoals').onclick=()=>{
+data.travelGoal=Math.max(0,Number($('travelTarget').value)||0);
+data.sipPlan=Math.max(0,Number($('sipTarget').value)||0);persist();alert('Savings goals saved ♡');
+};
 render();
 </script>
 </body>
